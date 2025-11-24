@@ -1,1 +1,1 @@
-# mailApiwithcorejavaconcept
+# mailapiwithcorejavaconcept
